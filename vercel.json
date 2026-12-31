@@ -1,5 +1,5 @@
 {
   "redirects": [
-    { "source": "/:path*", "destination": "https://zama-studio.vercel.app/:path*", "permanent": true }
+    { "source": "/(.*)", "destination": "https://zama-studio.vercel.app/$1", "permanent": true }
   ]
 }
